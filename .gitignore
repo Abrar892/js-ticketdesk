@@ -1,0 +1,6 @@
+node_modules/
+.tickets.json
+.tickets.json.tmp
+audit.jsonl
+*.log
+coverage/
